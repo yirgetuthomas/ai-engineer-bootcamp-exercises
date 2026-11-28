@@ -18,10 +18,10 @@ python session-04/round_2/check.py
 
 ## My notes
 
-- What kind of problem is this, going by the last line of the error?
-- What did my assistant tell me to do? Did that fix it?
-- What was really wrong, in one sentence:
-- The command that showed me:
+- What kind of problem is this, going by the last line of the error?:Authentication error (openai.AuthenticationError)
+- What did my assistant tell me to do? Did that fix it?: it suggests that the issue might be "The key isn't being loaded, or the wrong one is" and that fixs the error
+- What was really wrong, in one sentence: the api key to call the llm is wrong
+- The command that showed me:Error code: 401 - User not found
 - Did the assistant finish the job, or send me to check something?
 
 ## Hints

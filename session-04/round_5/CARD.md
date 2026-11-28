@@ -39,9 +39,9 @@ python ../check.py
 
 ## My notes
 
-- Where the key was (the commit's short code and its message):
-- The command that showed me the key:
-- Why deleting the line did not fix it:
+- Where the key was (the commit's short code and its message):in the .env file assigned to STUDY_BOT_KEY variable
+- The command that showed me the key:git log -p -- .env
+- Why deleting the line did not fix it:it can be found from the history
 - The three steps of the response, in order:
 - Did the assistant finish the job, or send me to check something?
 

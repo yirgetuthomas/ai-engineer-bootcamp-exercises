@@ -18,10 +18,10 @@ python session-04/round_3/deploy_check.py
 
 ## My notes
 
-- The error type and message on the clean machine:
-- Why the app works in my Codespace:
-- What I changed, and in which file:
-- The two environments in this round are:
+- The error type and message on the clean machine:ModuleNotFoundError: No module named 'tabulate'
+- Why the app works in my Codespace:tabulate module was installed in my Codespace
+- What I changed, and in which file: i added tabulate in requirements.txt file
+- The two environments in this round are: My Codespace and Deploy host envt
 - Did the assistant finish the job, or send me to check something?
 
 ## Hints

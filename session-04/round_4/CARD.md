@@ -11,6 +11,7 @@ Do not open or change `practice_api.py`. It stands in for a service you do not c
 ## Part 1: find out what went wrong (four minutes)
 
 Try. Your assistant is allowed. Write down what you pasted, and what it asked you for.
+I pasted "help me with this erro, 'Something went wrong: Error code: 429 - Rate limit exceeded: 2 requests per 4 seconds. Try again in 4 seconds.'", and he asked me "Quick fix: wait and retry automatically, or Put a small wrapper around your API call to handle the exception properly"
 
 Then stop. Part 2 uses a tool we look at together first. Working from the recording? Watch the two slides on logging, then come back.
 
@@ -27,11 +28,12 @@ python session-04/round_4/check.py
 
 ## My notes
 
-- In part 1, what did I paste, and what did the assistant ask me for?
-- The log line that named the cause (copy it here):
-- The status code in it, and what it means:
-- What I changed to fix it:
-- One thing that must never appear in a log line:
+- In part 1, what did I paste, and what did the assistant ask me for?:
+I pasted "help me with this erro, 'Something went wrong: Error code: 429 - Rate limit exceeded: 2 requests per 4 seconds. Try again in 4 seconds.'", and he asked me "Quick fix: wait and retry automatically, or Put a small wrapper around your API call to handle the exception properly"
+- The log line that named the cause (copy it here):2026-11-28 09:45:21 ERROR ask failed: question='What does temperature change?' status=429 seconds=0.0 error=Error code: 429 - Rate limit exceeded: 2 requests per 4 seconds. Try again in 4 seconds.
+- The status code in it, and what it means:429 - Rate limit exceeded
+- What I changed to fix it:I added 2 sends delay before asking another question
+- One thing that must never appear in a log line:a log line never records the key.
 - Did the assistant finish the job, or send me to check something?
 
 ## Hints

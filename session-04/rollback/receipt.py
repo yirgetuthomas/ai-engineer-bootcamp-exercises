@@ -6,7 +6,7 @@ Run it from the top folder of the repository:
 
 from prices import PRICES, TAX_RATE
 
-SHOP_NAME = "Corner Cafe"
+SHOP_NAME = "Thomas Corner Cafe"
 ORDER = ["coffee", "bagel", "coffee", "juice"]
 
 
