@@ -15,12 +15,12 @@ For each one, write **inside** or **around**, and what the assistant would have 
 
 | Failure | Inside or around? | What would an assistant have needed to see? |
 | --- | --- | --- |
-| Round 1: the report stops with `ValueError` | | |
-| Round 2: the script stops with a 401 | | |
-| Round 3: works in the Codespace, crashes on the clean machine | | |
-| Round 4: "Something went wrong." | | |
-| Round 5: the key that was deleted but not gone | | |
-| The bad change in the rollback exercise | | |
+| Round 1: the report stops with `ValueError` |inside | the code where the issue exist|
+| Round 2: the script stops with a 401 | around | the trace or error message |
+| Round 3: works in the Codespace, crashes on the clean machine | around | a requirement txt file to see if all required modules are listed|
+| Round 4: "Something went wrong." | inside | the code |
+| Round 5: the key that was deleted but not gone | around | git history |
+| The bad change in the rollback exercise | inside | the code and git history|
 
 ## The first check on each side
 
@@ -41,7 +41,7 @@ Around the code (which folder, which environment, which key, which status code, 
 ## The question to ask before you paste anything
 
 Write it in your own words:
-
+does the assistant explain the exact error message clearly and did I understand the solution very well before i use it as a fix
 ## To keep
 
 Three status codes:
